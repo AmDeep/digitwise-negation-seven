@@ -1,0 +1,15 @@
+[package]
+name = "digitwise-negation-seven"
+version = "0.1.0"
+edition = "2021"
+description = "Reference implementations and tests for digitwise modular negation"
+
+[lib]
+name = "digitwise_negation_seven"
+path = "src/lib.rs"
+
+[[bin]]
+name = "d7-bench"
+path = "src/bin/bench.rs"
+
+[dependencies]

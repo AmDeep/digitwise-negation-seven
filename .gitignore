@@ -1,0 +1,6 @@
+/rust/target/
+/cpp/build/
+/julia/Manifest.toml
+/julia/.julia/
+__pycache__/
+*.py[cod]
