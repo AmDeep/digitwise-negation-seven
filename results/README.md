@@ -28,12 +28,12 @@ are all string-based algorithms, not native integer baselines.
 | 16,384 | Julia | 76,515 | 74,220 | 60,739 | 21,334 |
 
 At 2,048 digits, alternating three-digit blocks had the lowest median among
-the seven string algorithms in this run. At 16,384 digits, streaming remainder
-was faster than the materialized and fused transforms in all three languages;
-the alternating-block implementation was fastest overall in Rust, C++, and
-Julia's recorded medians for that length. This demonstrates implementation-
-and size-dependent tradeoffs, not a universal ranking. The digitwise transform
-is not shown to be faster than direct streaming.
+the seven non-reduction string scans in this run. At 16,384 digits, streaming
+remainder was faster than the materialized and fused transforms in all three
+languages, while alternating blocks had the lowest recorded median among the
+scan methods. This demonstrates implementation- and size-dependent tradeoffs,
+not a universal ranking. The digitwise transforms are not shown to be faster
+than direct streaming.
 
 Repeated `q - 2r` at 2,048 digits measured 239,958 ns in Rust, 734,566 ns in
 C++, and 1,501,291 ns in Julia. These implementations use different numeric
